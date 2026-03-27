@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 - Premium Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2048</h1>
+            <div class="score-container">
+                <div class="score-box">
+                    <div class="score-label">Score</div>
+                    <div id="score" class="score-value">0</div>
+                </div>
+                <div class="score-box">
+                    <div class="score-label">Best</div>
+                    <div id="best-score" class="score-value">0</div>
+                </div>
+            </div>
+        </header>
+
+        <p style="opacity: 0.6; font-size: 0.9rem;">Join the numbers and get to the <strong>2048 tile!</strong></p>
+
+        <div id="game-board" class="game-board">
+            <!-- Grid Background -->
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+
+            <!-- Game Over Overlay -->
+            <div id="game-over" class="game-over">
+                <h2>Game Over!</h2>
+                <button class="new-game-btn" onclick="game.restart()">Try Again</button>
+            </div>
+        </div>
+
+        <button class="new-game-btn" onclick="game.restart()">New Game</button>
+        
+        <div style="margin-top: 1rem; opacity: 0.5; font-size: 0.8rem; text-align: center;">
+            Use <strong>Arrow Keys</strong> or <strong>WASD</strong> to move.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
